@@ -7,4 +7,5 @@ bind docker host's 127.0.0.1
 `127.0.0.1:3000:3000`
 
 docker build
-`docker build --no-cache .`
+
+`docker build --no-cache -t imageName .`
