@@ -9,3 +9,8 @@ bind docker host's 127.0.0.1
 docker build
 
 `docker build --no-cache -t imageName .`
+
+Shell Access
+
+`docker exec -it my-container-name bash`
+
