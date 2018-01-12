@@ -14,6 +14,16 @@ Shell Access
 
 `docker exec -it my-container-name bash`
 
+# Docker Compose
+
+`docker-compose up -d`
+-d detached
+
+`docker-compose ps`
+
+`docker-compose stop`
+
+
 # MySQL
 
 ## Create Database
