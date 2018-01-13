@@ -27,3 +27,5 @@ Shell Access
 [Adminer](https://github.com/andrzejsydor/docker/wiki/Adminer)
 
 [MySQL](https://github.com/andrzejsydor/docker/wiki/MySQL)
+
+[Postgres](https://github.com/andrzejsydor/docker/wiki/Postgres)
