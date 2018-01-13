@@ -34,6 +34,4 @@ https://hub.docker.com/_/mysql/
 
 `USE db_name;`
 
-# ADMINER
-
-https://hub.docker.com/_/adminer/
+[Adminer](https://github.com/andrzejsydor/docker/wiki/Adminer)
