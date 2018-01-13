@@ -24,14 +24,6 @@ Shell Access
 `docker-compose stop`
 
 
-# MySQL
-
-https://hub.docker.com/_/mysql/
-
-## Create Database
-
-`CREATE DATABASE db_name;`
-
-`USE db_name;`
-
 [Adminer](https://github.com/andrzejsydor/docker/wiki/Adminer)
+
+[MySQL](https://github.com/andrzejsydor/docker/wiki/MySQL)
