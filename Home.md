@@ -27,6 +27,17 @@ Shell Access
 
 `Ctrl+P Ctrl+Q`
 
+## clean
+
+`docker ps -a -q | \
+xargs --no-run-if-empty docker rm -f`
+
+`docker ps -a -q --filter status=exited | \
+xargs --no-run-if-empty docker rm`
+
+`docker container prune`
+
+
 ## Volumes
 
 `docker volume ls`
