@@ -23,6 +23,11 @@ Shell Access
 
 `docker-compose stop`
 
+## detaching containers without stopping them
+
+`Ctrl+P Ctrl+Q`
+
+# sub-pages
 
 [Adminer](https://github.com/andrzejsydor/docker/wiki/Adminer)
 
