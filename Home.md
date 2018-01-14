@@ -37,6 +37,14 @@ xargs --no-run-if-empty docker rm`
 
 `docker container prune`
 
+## Compare containers with error
+
+`
+comm -3 \
+<(docker ps -a -q --filter=status=exited | sort) \
+<(docker ps -a -q --filter=status=exited | sort) \
+xargs --no-run-if-empty docker inspect > error_containers
+`
 
 ## Volumes
 
