@@ -27,6 +27,12 @@ Shell Access
 
 `Ctrl+P Ctrl+Q`
 
+## Volumes
+
+`docker volume ls`
+
+`docker volume inspect {volume_id}`
+
 # sub-pages
 
 [Adminer](https://github.com/andrzejsydor/docker/wiki/Adminer)
