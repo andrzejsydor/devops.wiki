@@ -59,3 +59,5 @@ xargs --no-run-if-empty docker inspect > error_containers
 [MySQL](https://github.com/andrzejsydor/docker/wiki/MySQL)
 
 [Postgres](https://github.com/andrzejsydor/docker/wiki/Postgres)
+
+[Portainer](https://github.com/portainer/portainer)
