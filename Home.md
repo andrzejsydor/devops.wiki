@@ -52,6 +52,14 @@ xargs --no-run-if-empty docker inspect > error_containers
 
 `docker volume inspect {volume_id}`
 
+## Flattening images (remove secret information from the layer history)
+
+`docker export container-d` - export to TAR
+
+`docker import ...` - import from TAR
+
+`docker export container-id | docker import - container`
+
 # sub-pages
 
 [Adminer](https://github.com/andrzejsydor/docker/wiki/Adminer)
