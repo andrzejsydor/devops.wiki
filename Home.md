@@ -62,7 +62,7 @@ xargs --no-run-if-empty docker inspect > error_containers
 
 # sub-pages
 
-[Adminer](https://github.com/andrzejsydor/docker/wiki/Adminer)
+[Adminer](./Adminer)
 
 [MySQL](https://github.com/andrzejsydor/docker/wiki/MySQL)
 
