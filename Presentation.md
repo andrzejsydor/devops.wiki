@@ -34,3 +34,40 @@ docker volume prune
 ```
 
 
+# Docker Machine
+
+## Biggest strength
+* provide interfaces to several public cloud providers:
+ * Amazon Web Services
+ * Microsoft Azure
+ * DigitalOcean
+ * Exoscale
+ * Coogle Compute Engine
+ * Rackspace
+ * IBM SoftLayer
+* Self-hosted VM/Cloud platforms
+ * Microsoft Hyper-V
+ * OpenStack
+ * VMmare vSphere
+* Locally hosted hypervisiors
+ * Oracle VirtualBox
+ * VMmare Fusion
+ * VMmare Workstation
+
+### Deploying local Docker hosts with Docker Machine
+```bash
+docker-machine create --driver virtualbox docker-local
+```
+```bash
+docker-machine env docker-local
+```
+```bash
+docker-machine ls
+```
+```bash
+docker-machine ssh docker-local
+```
+```bash
+docker-machine ip docker-local
+```
+
