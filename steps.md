@@ -5,6 +5,11 @@ curl 127.0.0.1:80
 ```
 ---
 
+# Tips
+## Docker stop all
+```
+docker stop $(docker ps -q)
+```
 # Conflict
 ### The container name "<container_name>" is already in use by container <container_id>
 
