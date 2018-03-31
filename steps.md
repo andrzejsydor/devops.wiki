@@ -6,7 +6,8 @@ curl 127.0.0.1:80
 ---
 
 # Conflict
-## The container name "<container_name>" is already in use by container <container_id>
+### The container name "<container_name>" is already in use by container <container_id>
+
 ```
 docker rm <container_name>
 ```
