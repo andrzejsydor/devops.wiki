@@ -10,6 +10,10 @@ curl 127.0.0.1:80
 ```
 docker stop $(docker ps -q)
 ```
+## Docker remove all containers
+```
+docker rm $(docker ps -a -q)
+```
 # Conflict
 ### The container name "<container_name>" is already in use by container <container_id>
 
