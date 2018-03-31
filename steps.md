@@ -9,6 +9,9 @@ curl 127.0.0.1:80
 cd ~/src/github/docker/nginx/nginx-with-content/
 ./build ng1 ng1
 ./build ng2 ng2
+
+docker run --name ng1 -it -p 80:80 -d ng1
+docker run --name ng2 -it -p 81:80 -d ng2
 ```
 
 ---
