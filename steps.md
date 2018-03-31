@@ -16,6 +16,14 @@ docker run --name ng2 -it -p 81:80 -d ng2
 curl 127.0.0.1:80 #ng1
 curl 127.0.0.1:81 #ng2
 ```
+---
+
+```
+docker run -v ~/src/github/docker/nginx/nginx-with-content/static-html-directory/:/usr/share/nginx/html/ --name myng -it -p 80:80 -d nginx-alpine
+curl 127.0.0.1:80
+echo 'work' > ~/src/github/docker/nginx/nginx-with-content/static-html-directory/index.html
+curl 127.0.0.1:80
+```
 
 ---
 # Tips
