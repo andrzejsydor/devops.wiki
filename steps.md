@@ -35,6 +35,12 @@ docker stop $(docker ps -q)
 ```
 docker rm $(docker ps -a -q)
 ```
+### Docker exec command
+```
+docker exec <container> <command>
+#docker exec ng2 ls /usr/share/nginx/html
+```
+
 # Conflict
 ### The container name "<container_name>" is already in use by container <container_id>
 
