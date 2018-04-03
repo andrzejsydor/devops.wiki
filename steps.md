@@ -21,6 +21,11 @@ docker run --name ng2 -it -p 81:80 -d ng2
 curl 127.0.0.1:80 #ng1
 curl 127.0.0.1:81 #ng2
 ```
+```
+docker-compose up -d
+docker-compose ps
+docker-compose stop
+```
 ---
 
 ```
