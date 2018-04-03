@@ -38,7 +38,8 @@ curl 127.0.0.1:80
 ---
 ```
 docker run --name curl-cont -it -d curl
-docker exec -it curl-cont /bin/bash
+docker run --net=curl-net --name curl-cont -it curl
+#docker exec -it curl-cont /bin/bash
 
 ```
 ---
