@@ -32,6 +32,10 @@ curl 127.0.0.1:80
 
 ---
 # Tips
+## Portainer
+```
+docker run -d -p 9000:9000 --restart always -v /var/run/docker.sock:/var/run/docker.sock -v /opt/portainer:/data portainer/portainer
+```
 ## Docker stop all
 ```
 docker stop $(docker ps -q)
