@@ -9,7 +9,7 @@ docker-compose ps
 docker-compose stop
 ```
 ---
-
+## Build
 ```
 cd ~/src/github/docker/nginx/nginx-with-content/
 ./build ng1 ng1
@@ -27,7 +27,7 @@ docker-compose ps
 docker-compose stop
 ```
 ---
-
+## Volume
 ```
 docker run -v ~/src/github/docker/nginx/nginx-with-content/static-html-directory/:/usr/share/nginx/html/ --name myng -it -p 80:80 -d nginx:alpine
 curl 127.0.0.1:80
@@ -36,11 +36,15 @@ curl 127.0.0.1:80
 ```
 
 ---
+## Network
 ```
 docker run --name curl-cont -it -d curl
 docker run --net=curl-net --name curl-cont -it curl
 #docker exec -it curl-cont /bin/bash
 
+```
+```
+docker-compose -f docker-compose-network.yml -d up
 ```
 ---
 # Tips
