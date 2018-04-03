@@ -38,10 +38,11 @@ curl 127.0.0.1:80
 ---
 ## Network
 ```
-docker run --name curl-cont -it -d curl
-docker run --net=curl-net --name curl-cont -it curl
+docker network ls
+docker network create curl-net
+docker run --net curl-net -it --name nginx-cont -p 80:80 -d nginx:alpine
+docker run -it --net curl-net --name curl-cont curl
 #docker exec -it curl-cont /bin/bash
-
 ```
 ```
 docker-compose -f docker-compose-network.yml -d up
